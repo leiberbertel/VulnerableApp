@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: '30 3 * * *'
   workflow_dispatch:
+  push:
+    branches: [ci/sonarqube-run]
 
 # The results commit pushes with GH_TRAFFIC_TOKEN, so the job token only needs to read
 permissions:
